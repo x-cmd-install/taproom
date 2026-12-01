@@ -45,12 +45,12 @@ Total: **3,795** lines of code across **33** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 3 | 0 | 0 | 0 | 0 | 9 |
-| last60d | 2026-10-01 | 3 | 1 | 0 | 0 | 0 | 10 |
-| 90d | 2026-09-01 | 3 | 1 | 0 | 0 | 0 | 10 |
-| last180d | 2026-06-03 | 4 | 3 | 1 | 4 | 2 | 20 |
-| 360d | 2025-12-05 | 7 | 5 | 2 | 6 | 3 | 29 |
-| last720d | 2024-12-10 | 33 | 11 | 2 | 16 | 5 | 224 |
+| 30d | 2026-11-01 | 3 | 0 | 0 | 0 | 0 | 9 |
+| last60d | 2026-10-02 | 3 | 1 | 0 | 0 | 0 | 10 |
+| 90d | 2026-09-02 | 3 | 1 | 0 | 0 | 0 | 10 |
+| last180d | 2026-06-04 | 4 | 3 | 1 | 4 | 2 | 20 |
+| 360d | 2025-12-06 | 7 | 5 | 2 | 6 | 3 | 29 |
+| last720d | 2024-12-11 | 33 | 11 | 2 | 16 | 5 | 224 |
 
 ## Release assets
 
@@ -69,4 +69,4 @@ Install metadata for taproom lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:26:31Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:38:29Z._
