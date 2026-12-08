@@ -14,13 +14,14 @@ x install taproom
 
 ## Code insight
 
-Total: **3,795** lines of code across **33** files in the top 5 languages.
+Total: **5,280** lines of code across **40** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 3,755 | 130 | 546 | 31 |
+| Go | 5,234 | 154 | 681 | 37 |
 | Makefile | 40 | 0 | 10 | 1 |
-| Markdown | 0 | 103 | 33 | 1 |
+| Toml | 6 | 22 | 6 | 1 |
+| Markdown | 0 | 103 | 37 | 1 |
 
 ## Source
 
@@ -29,36 +30,36 @@ Total: **3,795** lines of code across **33** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.7.2` (2026-11-19)
-- **Last commit**: 2026-11-19
+- **Latest**: `v0.8.0` (2026-12-07)
+- **Last commit**: 2026-12-08
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 741 · **Forks**: 18 · **Open issues**: 21 · **Contributors**: 9
+- **Stars**: 740 · **Forks**: 18 · **Open issues**: 21 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 33 · **Merged PRs**: 11 · **Open PRs**: 2 · **Closed issues**: 16 · **Open issues**: 5 · **Commits**: 224
+- **Releases**: 34 · **Merged PRs**: 11 · **Open PRs**: 2 · **Closed issues**: 16 · **Open issues**: 5 · **Commits**: 258
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 3 | 1 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 3 | 1 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-09 | 4 | 3 | 1 | 3 | 2 | 0 |
-| 360d | 2025-12-11 | 7 | 5 | 2 | 5 | 3 | 0 |
-| last720d | 2024-12-16 | 33 | 11 | 2 | 16 | 5 | 224 |
+| 30d | 2026-11-08 | 4 | 0 | 0 | 0 | 0 | 43 |
+| last60d | 2026-10-09 | 4 | 1 | 0 | 0 | 0 | 44 |
+| 90d | 2026-09-09 | 4 | 1 | 0 | 0 | 0 | 44 |
+| last180d | 2026-06-11 | 5 | 3 | 1 | 3 | 2 | 54 |
+| 360d | 2025-12-13 | 8 | 4 | 2 | 5 | 3 | 62 |
+| last720d | 2024-12-18 | 34 | 11 | 2 | 16 | 5 | 258 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksum.txt](https://github.com/hzqtc/taproom/releases/download/v0.7.2/checksum.txt) | 188 B | `other` |
-| [taproom-darwin-amd64.tar.gz](https://github.com/hzqtc/taproom/releases/download/v0.7.2/taproom-darwin-amd64.tar.gz) | 6.4 MiB | `native/darwin/x64` |
-| [taproom-darwin-arm64.tar.gz](https://github.com/hzqtc/taproom/releases/download/v0.7.2/taproom-darwin-arm64.tar.gz) | 6.0 MiB | `native/darwin/arm64` |
+| [checksum.txt](https://github.com/hzqtc/taproom/releases/download/v0.8.0/checksum.txt) | 188 B | `other` |
+| [taproom-darwin-amd64.tar.gz](https://github.com/hzqtc/taproom/releases/download/v0.8.0/taproom-darwin-amd64.tar.gz) | 6.5 MiB | `native/darwin/x64` |
+| [taproom-darwin-arm64.tar.gz](https://github.com/hzqtc/taproom/releases/download/v0.8.0/taproom-darwin-arm64.tar.gz) | 6.1 MiB | `native/darwin/arm64` |
 
 ## Improve this data
 
@@ -69,4 +70,4 @@ Install metadata for taproom lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:34:24Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:14:16Z._

@@ -14,13 +14,14 @@ x install taproom
 
 ## 代码洞察
 
-合计: **3,795** 行代码（覆盖前 5 种语言、共 **33** 个文件）。
+合计: **5,280** 行代码（覆盖前 5 种语言、共 **40** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 3,755 | 130 | 546 | 31 |
+| Go | 5,234 | 154 | 681 | 37 |
 | Makefile | 40 | 0 | 10 | 1 |
-| Markdown | 0 | 103 | 33 | 1 |
+| Toml | 6 | 22 | 6 | 1 |
+| Markdown | 0 | 103 | 37 | 1 |
 
 ## 源代码
 
@@ -29,36 +30,36 @@ x install taproom
 
 ## 发布
 
-- **最新版本**: `v0.7.2` (2026-11-19)
-- **最近提交**: 2026-11-19
+- **最新版本**: `v0.8.0` (2026-12-07)
+- **最近提交**: 2026-12-08
 - **Release 含资产**: 3 个
 
 ## 流行度
 
-- **Star**: 741 · **Fork**: 18 · **开放 issue**: 21 · **贡献者**: 9
+- **Star**: 740 · **Fork**: 18 · **开放 issue**: 21 · **贡献者**: 9
 
 ## 累计统计
 
-- **发布数**: 33 · **已合并 PR**: 11 · **开放 PR**: 2 · **已关闭 issue**: 16 · **开放 issue**: 5 · **提交数**: 224
+- **发布数**: 34 · **已合并 PR**: 11 · **开放 PR**: 2 · **已关闭 issue**: 16 · **开放 issue**: 5 · **提交数**: 258
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 3 | 1 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 3 | 1 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-09 | 4 | 3 | 1 | 3 | 2 | 0 |
-| 360d | 2025-12-11 | 7 | 5 | 2 | 5 | 3 | 0 |
-| last720d | 2024-12-16 | 33 | 11 | 2 | 16 | 5 | 224 |
+| 30d | 2026-11-08 | 4 | 0 | 0 | 0 | 0 | 43 |
+| last60d | 2026-10-09 | 4 | 1 | 0 | 0 | 0 | 44 |
+| 90d | 2026-09-09 | 4 | 1 | 0 | 0 | 0 | 44 |
+| last180d | 2026-06-11 | 5 | 3 | 1 | 3 | 2 | 54 |
+| 360d | 2025-12-13 | 8 | 4 | 2 | 5 | 3 | 62 |
+| last720d | 2024-12-18 | 34 | 11 | 2 | 16 | 5 | 258 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksum.txt](https://github.com/hzqtc/taproom/releases/download/v0.7.2/checksum.txt) | 188 B | `other` |
-| [taproom-darwin-amd64.tar.gz](https://github.com/hzqtc/taproom/releases/download/v0.7.2/taproom-darwin-amd64.tar.gz) | 6.4 MiB | `native/darwin/x64` |
-| [taproom-darwin-arm64.tar.gz](https://github.com/hzqtc/taproom/releases/download/v0.7.2/taproom-darwin-arm64.tar.gz) | 6.0 MiB | `native/darwin/arm64` |
+| [checksum.txt](https://github.com/hzqtc/taproom/releases/download/v0.8.0/checksum.txt) | 188 B | `other` |
+| [taproom-darwin-amd64.tar.gz](https://github.com/hzqtc/taproom/releases/download/v0.8.0/taproom-darwin-amd64.tar.gz) | 6.5 MiB | `native/darwin/x64` |
+| [taproom-darwin-arm64.tar.gz](https://github.com/hzqtc/taproom/releases/download/v0.8.0/taproom-darwin-arm64.tar.gz) | 6.1 MiB | `native/darwin/arm64` |
 
 ## 改进这些数据
 
@@ -69,4 +70,4 @@ taproom 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T08:34:24Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T11:14:16Z._
