@@ -36,22 +36,22 @@ Total: **5,280** lines of code across **40** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 740 · **Forks**: 18 · **Open issues**: 21 · **Contributors**: 9
+- **Stars**: 739 · **Forks**: 18 · **Open issues**: 21 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 11 · **Open PRs**: 2 · **Closed issues**: 16 · **Open issues**: 5 · **Commits**: 258
+- **Releases**: 34 · **Merged PRs**: 11 · **Open PRs**: 2 · **Closed issues**: 16 · **Open issues**: 5 · **Commits**: 259
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 4 | 0 | 0 | 0 | 0 | 43 |
-| last60d | 2026-10-09 | 4 | 1 | 0 | 0 | 0 | 44 |
-| 90d | 2026-09-09 | 4 | 1 | 0 | 0 | 0 | 44 |
-| last180d | 2026-06-11 | 5 | 3 | 1 | 3 | 2 | 54 |
-| 360d | 2025-12-13 | 8 | 4 | 2 | 5 | 3 | 62 |
-| last720d | 2024-12-18 | 34 | 11 | 2 | 16 | 5 | 258 |
+| 30d | 2026-11-09 | 4 | 0 | 0 | 0 | 0 | 44 |
+| last60d | 2026-10-10 | 4 | 1 | 0 | 0 | 0 | 45 |
+| 90d | 2026-09-10 | 4 | 1 | 0 | 0 | 0 | 45 |
+| last180d | 2026-06-12 | 5 | 3 | 1 | 3 | 2 | 55 |
+| 360d | 2025-12-14 | 8 | 4 | 2 | 5 | 3 | 63 |
+| last720d | 2024-12-19 | 34 | 11 | 2 | 16 | 5 | 259 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for taproom lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:14:16Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:56:13Z._
