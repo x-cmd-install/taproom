@@ -30,36 +30,36 @@ Total: **5,280** lines of code across **40** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.8.0` (2026-12-07)
-- **Last commit**: 2026-12-08
+- **Latest**: `v0.9.0` (2026-12-10)
+- **Last commit**: 2026-12-10
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 739 · **Forks**: 18 · **Open issues**: 21 · **Contributors**: 9
+- **Stars**: 741 · **Forks**: 18 · **Open issues**: 21 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 11 · **Open PRs**: 2 · **Closed issues**: 16 · **Open issues**: 5 · **Commits**: 259
+- **Releases**: 35 · **Merged PRs**: 11 · **Open PRs**: 2 · **Closed issues**: 16 · **Open issues**: 5 · **Commits**: 261
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 4 | 0 | 0 | 0 | 0 | 44 |
-| last60d | 2026-10-10 | 4 | 1 | 0 | 0 | 0 | 45 |
-| 90d | 2026-09-10 | 4 | 1 | 0 | 0 | 0 | 45 |
-| last180d | 2026-06-12 | 5 | 3 | 1 | 3 | 2 | 55 |
-| 360d | 2025-12-14 | 8 | 4 | 2 | 5 | 3 | 63 |
-| last720d | 2024-12-19 | 34 | 11 | 2 | 16 | 5 | 259 |
+| 30d | 2026-11-10 | 5 | 0 | 0 | 0 | 0 | 46 |
+| last60d | 2026-10-11 | 5 | 1 | 0 | 0 | 0 | 47 |
+| 90d | 2026-09-11 | 5 | 1 | 0 | 0 | 0 | 47 |
+| last180d | 2026-06-13 | 6 | 3 | 1 | 3 | 2 | 57 |
+| 360d | 2025-12-15 | 9 | 4 | 2 | 5 | 3 | 65 |
+| last720d | 2024-12-20 | 35 | 11 | 2 | 16 | 5 | 261 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksum.txt](https://github.com/hzqtc/taproom/releases/download/v0.8.0/checksum.txt) | 188 B | `other` |
-| [taproom-darwin-amd64.tar.gz](https://github.com/hzqtc/taproom/releases/download/v0.8.0/taproom-darwin-amd64.tar.gz) | 6.5 MiB | `native/darwin/x64` |
-| [taproom-darwin-arm64.tar.gz](https://github.com/hzqtc/taproom/releases/download/v0.8.0/taproom-darwin-arm64.tar.gz) | 6.1 MiB | `native/darwin/arm64` |
+| [checksum.txt](https://github.com/hzqtc/taproom/releases/download/v0.9.0/checksum.txt) | 188 B | `other` |
+| [taproom-darwin-amd64.tar.gz](https://github.com/hzqtc/taproom/releases/download/v0.9.0/taproom-darwin-amd64.tar.gz) | 6.5 MiB | `native/darwin/x64` |
+| [taproom-darwin-arm64.tar.gz](https://github.com/hzqtc/taproom/releases/download/v0.9.0/taproom-darwin-arm64.tar.gz) | 6.1 MiB | `native/darwin/arm64` |
 
 ## Improve this data
 
@@ -70,4 +70,4 @@ Install metadata for taproom lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:56:13Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:38:56Z._
