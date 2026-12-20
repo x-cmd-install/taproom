@@ -1,7 +1,7 @@
 - repo: homebrew
   srcname: taproom
   visiblename: taproom
-  version: 0.7.2
+  version: 0.9.0
   origversion: null
   status: unique
   summary: Interactive TUI for Homebrew
