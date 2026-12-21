@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 188,
       "digest": "sha256:3706a34c57377a883be27c3b83a48d996a07bb96705fe07091098116b08d1597",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-10T06:45:09Z",
       "updated_at": "2026-12-10T06:45:09Z",
       "browser_download_url": "https://github.com/hzqtc/taproom/releases/download/v0.9.0/checksum.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 6835863,
       "digest": "sha256:9de4e777f6a160118f998830d32abe40e1c7e88ea6917d3ef6e20c21df45a0ea",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-10T06:45:09Z",
       "updated_at": "2026-12-10T06:45:12Z",
       "browser_download_url": "https://github.com/hzqtc/taproom/releases/download/v0.9.0/taproom-darwin-amd64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 6367469,
       "digest": "sha256:b0ecb166de851a47e8c29aefc646a4beaa1520a90cfe67336e14683e4d19a0cc",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-10T06:45:09Z",
       "updated_at": "2026-12-10T06:45:11Z",
       "browser_download_url": "https://github.com/hzqtc/taproom/releases/download/v0.9.0/taproom-darwin-arm64.tar.gz"
